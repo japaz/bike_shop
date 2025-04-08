@@ -1,0 +1,59 @@
+full_suspension:
+  part: frame
+  name: "Full suspension"
+  base_price: 130.00
+  in_stock: true
+
+diamond_frame:
+  part: frame
+  name: "Diamons frame"
+  base_price: 100.00
+  in_stock: true
+
+shiny_frame:
+  part: finish
+  name: "Shiny frame"
+  base_price: 30.00
+  in_stock: true
+
+matte_frame:
+  part: finish
+  name: "Matte frame"
+  base_price: 30.00
+  in_stock: true
+
+road_wheels:
+  part: wheels
+  name: "Road wheels"
+  base_price: 80.00
+  in_stock: true
+
+rim_color_blue:
+  part: rim_color
+  name: "Rim color blue"
+  base_price: 20.00
+  in_stock: true
+
+single_speed_chain:
+  part: chain
+  name: "Single-speed chain"
+  base_price: 43.00
+  in_stock: true
+
+mountain_wheels:
+  part: wheels
+  name: "Mountain wheels"
+  base_price: 100.00
+  in_stock: true
+
+fat_bike_wheels:
+  part: wheels
+  name: "Fat bike wheels"
+  base_price: 120.00
+  in_stock: true
+
+rim_color_red:
+  part: rim_color
+  name: "Rim color red"
+  base_price: 25.00
+  in_stock: true

@@ -14,7 +14,6 @@ ActiveRecord::Schema[8.0].define(version: 2025_04_07_120632) do
   create_table "cart_item_selections", force: :cascade do |t|
     t.integer "cart_item_id", null: false
     t.integer "option_id", null: false
-    t.decimal "price_at_selection", precision: 10, scale: 2
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["cart_item_id", "option_id"], name: "index_cart_item_selections_on_cart_item_id_and_option_id", unique: true

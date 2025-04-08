@@ -1,0 +1,4 @@
+bike:
+  name: "Bike"
+  description: "A high-quality bike"
+  active: true

@@ -1,0 +1,8 @@
+# test/fixtures/carts.yml
+one:
+  session_token: "session_token_1"
+  email: "user1@example.com"
+
+two:
+  session_token: "session_token_2"
+  email: "user2@example.com"

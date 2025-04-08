@@ -1,0 +1,9 @@
+mountain_wheels_require_full_suspension:
+  source_option: mountain_wheels
+  constraint_type: <%= OptionConstraint.constraint_types[:requires] %>
+  target_option: full_suspension
+
+fat_bike_wheels_excludes_rim_color_red:
+  source_option: fat_bike_wheels
+  constraint_type: <%= OptionConstraint.constraint_types[:excludes] %>
+  target_option: rim_color_red

@@ -1,0 +1,19 @@
+frame:
+  name: "Frame"
+  product: bike
+
+wheels:
+  name: "Wheels"
+  product: bike
+
+chain:
+  name: "Chain"
+  product: bike
+
+finish:
+  name: "Finish"
+  product: bike
+
+rim_color:
+  name: "Rim Color"
+  product: bike

@@ -1,0 +1,4 @@
+# test/fixtures/cart_items.yml
+one:
+  cart: one
+  product: bike

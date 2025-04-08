@@ -1,0 +1,9 @@
+matte_frame_over_full_suspension:
+  option: matte_frame
+  conditional_option: full_suspension
+  override_price: 50.00
+
+matte_frame_over_diamond_frame:
+  option: matte_frame
+  conditional_option: diamond_frame
+  override_price: 35.00
